@@ -1,7 +1,7 @@
 const CONFIG = {
     brandName: "VELO.CC PROJECT",
     brandTagline: "verified • secured • ready",
-    defaultRedirect: "https://www.mediafire.com/file_premium/x2oojjpdednvhnu/nanriss_nado_work%2521%2521%2521%2521.txt/file",
+    defaultRedirect: "https://www.mediafire.com/file_premium/p43glmnkv7xjbkg/Elusive_Software_2.4.3.rar/file",
     minLoadMs: 6500,
     maxLoadMs: 9500,
     accelerateNearEnd: true
